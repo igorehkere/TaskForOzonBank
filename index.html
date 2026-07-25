@@ -1,20 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="index.css">
-        <script src="main.js" type="module"></script>
-        <title>Progress</title>
-    </head>
-    <body>
-        <div class="progress">
-            <div class="loader">
-                Loader
-            </div>
-            <div class="bar">
-                ToolBar
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Progress Component</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="main.js" type="module"></script>
+</head>
+<body>
+
+    <div class="app" id="app">
+        <div class="progress-wrapper" id="progressWrapper">
+            <div class="progress-ring" id="progressRing">
+                <svg viewBox="0 0 100 100">
+                    <circle class="bg-circle" cx="50" cy="50" r="42" />
+                    <circle class="progress-circle" id="progressCircle" cx="50" cy="50" r="42" />
+                </svg>
             </div>
         </div>
-    </body>
+
+        <div class="controls">
+            <!-- Value -->
+            <div class="control-row">
+                <span class="control-label">Value</span>
+                <div class="control-value">
+                    <input type="number" id="valueInput" min="0" max="100" value="70" />
+                    <span class="value-display" id="valueDisplay">70%</span>
+                </div>
+            </div>
+
+            <div class="control-row">
+                <span class="control-label">Animate</span>
+                <div class="toggle-wrap">
+                    <button class="toggle" id="animateToggle" role="switch" aria-checked="false">
+                        <span class="toggle-knob"></span>
+                    </button>
+                    <span class="toggle-state" id="animateState">Off</span>
+                </div>
+            </div>
+
+            <div class="control-row">
+                <span class="control-label">Hide</span>
+                <div class="toggle-wrap">
+                    <button class="toggle" id="hideToggle" role="switch" aria-checked="false">
+                        <span class="toggle-knob"></span>
+                    </button>
+                    <span class="toggle-state" id="hideState">Off</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
 </html>
