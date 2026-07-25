@@ -56,7 +56,7 @@ body {
 
 
 .progress-ring.animated {
-    animation: spin 2s linear infinite;
+    animation: spin 1s linear infinite;
 }
 
 @keyframes spin {
@@ -81,7 +81,7 @@ body {
     fill: none;
     stroke: #005CFF;
     stroke-width: 10;
-    transition: stroke-dashoffset 0.3s ease;
+    transition: stroke-dashoffset 0.1s ease;
     transform-origin: center;
 }
 

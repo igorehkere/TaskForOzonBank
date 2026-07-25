@@ -35,15 +35,18 @@ function startAnimation() {
   
   render();
 
-  animationInterval = setInterval(() => {
-    state.animationValue += 1;
+  setTimeout(() => {
+    animationInterval = setInterval(() => {
 
-    if (state.animationValue >= 100) {
-      state.animationValue = 0;
-    }
+      state.animationValue += 1;
 
-    render();
-  }, 60); 
+      if (state.animationValue >= 100) {
+        state.animationValue = 0;
+      }
+      
+      render();
+    }, 60); 
+  }, 500)
 }
 
 function stopAnimation() {
